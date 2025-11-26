@@ -1,0 +1,18 @@
+.footer {
+  padding: 2rem;
+  background: var(--blue);
+  color: #aaa;
+  text-align: center;
+  margin-top: 4rem;
+}
+
+.link {
+  color: #aaa;
+  text-decoration: none;
+  transition: 0.2s ease;
+
+  &:hover {
+    color: #fff;
+    text-decoration: underline;
+  }
+}
